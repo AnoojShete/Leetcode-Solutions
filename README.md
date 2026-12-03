@@ -4,13 +4,13 @@
 
 | Metric | Count |
 |---|---:|
-| **Total Problems** | **612** |
+| **Total Problems** | **613** |
 
 ## Solutions by Language
 
 | **Language** | **Problems** |
 |---|---:|
-| C++ | 551 |
+| C++ | 552 |
 | JavaScript | 50 |
 | Python | 7 |
 | Java | 6 |
