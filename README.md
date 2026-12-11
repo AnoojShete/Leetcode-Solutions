@@ -4,13 +4,13 @@
 
 | Metric | Count |
 |---|---:|
-| **Total Problems** | **613** |
+| **Total Problems** | **615** |
 
 ## Solutions by Language
 
 | **Language** | **Problems** |
 |---|---:|
-| C++ | 552 |
+| C++ | 553 |
 | JavaScript | 50 |
 | Python | 7 |
 | Java | 6 |
@@ -29,15 +29,3 @@ Arrays · Strings · Linked Lists · Trees · Graphs · Dynamic Programming · G
 ## Profile
 
 [LeetCode Profile](https://leetcode.com/u/anoojshete)
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Two Pointers
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [3884-first-matching-character-from-both-ends](https://github.com/AnoojShete/Leetcode-Solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
-## String
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [3884-first-matching-character-from-both-ends](https://github.com/AnoojShete/Leetcode-Solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
-<!---LeetCode Topics End-->
