@@ -29,3 +29,23 @@ Arrays · Strings · Linked Lists · Trees · Graphs · Dynamic Programming · G
 ## Profile
 
 [LeetCode Profile](https://leetcode.com/u/anoojshete)
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/AnoojShete/Leetcode-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
+## Depth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/AnoojShete/Leetcode-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/AnoojShete/Leetcode-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/AnoojShete/Leetcode-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
+<!---LeetCode Topics End-->
